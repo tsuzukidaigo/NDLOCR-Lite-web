@@ -1,32 +1,4 @@
-# NDLOCR-Liteアプリケーションのリポジトリ
-
-NDLOCR-Liteを利用してテキスト化を実行するためのアプリケーションを提供するリポジトリです。
-
-NDLOCR-Liteは、[NDLOCR](https://github.com/ndl-lab/ndlocr_cli)の軽量版を目指して開発したOCRであり、ノートパソコン等の一般的な家庭用コンピュータやOS環境で、図書や雑誌といった資料のデジタル化画像からテキストデータが作成できるOCRです。
-
-GPUを必要としないOCR処理に特徴があり、ノートパソコン等の一般的な家庭用コンピュータやOS環境において高速に実行可能です。
-
-Windows(Windows 11)、Mac(Apple M4, macOS Sequoia)及びLinux(Ubuntu 22.04)環境において動作確認しています。
-
-本プログラムは[NDLラボ](https://lab.ndl.go.jp)におけるこれまでの調査研究活動によって得られた知見、特に[NDL古典籍OCR-Lite](https://github.com/ndl-lab/ndlkotenocr-lite)の開発経験を踏まえて職員が内製で開発しました。
-
-本プログラムは、国立国会図書館がCC BY 4.0ライセンスで公開するものです。詳細については[LICENCE](./LICENCE)をご覧ください。なお、本アプリケーションの実行時に利用するライブラリ等のライセンスについては[LICENCE_DEPENDENCIES](./LICENCE_DEPENDENCEIES)をご覧ください。
-
-
-## デスクトップアプリケーションによる利用
-
-**デスクトップアプリケーションを利用する際には、日本語（全角文字）を含まないパスにアプリケーションを配置してください。全角文字を含む場合に起動しないことがあります。**
-
-[releases](https://github.com/ndl-lab/ndlocr-lite/releases)からお使いのOS環境（Windows/Mac/Linux）に合ったファイルをダウンロードしてください。
-
-
-デスクトップアプリケーションの操作方法については[NDLOCR-Liteの使い方](https://lab.ndl.go.jp/data_set/ndlocrlite-usage/)、ビルド方法については[デスクトップアプリケーションの利用方法](./ndlocr-lite-gui/README.md)を参照してください。
-
-
-次のgifアニメーションは、
-
-[国立国会図書館総務部総務課 編『国立国会図書館年報』昭和27年度,国立国会図書館,1954. 国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/3048008"](https://dl.ndl.go.jp/pid/3048008/1/24)
-
+# N
 をNDLOCR-Liteの画面キャプチャ機能によって、画像ファイルを介さずにテキスト化するデモを示しています。
 
 <img src="resource/demo_lite.gif" width="600">
@@ -109,3 +81,78 @@ NDLOCR-Liteは「レイアウト認識」、「文字列認識」、「読み順
 レイアウト認識及び文字列認識の機械学習モデルは、いずれもpytorchをフレームワークとした学習を行った後にONNX形式に変換して利用しています。詳しくは[学習及びモデル変換手順](/train/README.md)をご覧ください。
 
 
+DLOCR-Liteアプリケーションのリポジトリ
+
+NDLOCR-Liteを利用してテキスト化を実行するためのアプリケーションを提供するリポジトリです。
+
+NDLOCR-Liteは、[NDLOCR](https://github.com/ndl-lab/ndlocr_cli)の軽量版を目指して開発したOCRであり、ノートパソコン等の一般的な家庭用コンピュータやOS環境で、図書や雑誌といった資料のデジタル化画像からテキストデータが作成できるOCRです。
+
+GPUを必要としないOCR処理に特徴があり、ノートパソコン等の一般的な家庭用コンピュータやOS環境において高速に実行可能です。
+
+Windows(Windows 11)、Mac(Apple M4, macOS Sequoia)及びLinux(Ubuntu 22.04)環境において動作確認しています。
+
+本プログラムは[NDLラボ](https://lab.ndl.go.jp)におけるこれまでの調査研究活動によって得られた知見、特に[NDL古典籍OCR-Lite](https://github.com/ndl-lab/ndlkotenocr-lite)の開発経験を踏まえて職員が内製で開発しました。
+
+本プログラムは、国立国会図書館がCC BY 4.0ライセンスで公開するものです。詳細については[LICENCE](./LICENCE)をご覧ください。なお、本アプリケーションの実行時に利用するライブラリ等のライセンスについては[LICENCE_DEPENDENCIES](./LICENCE_DEPENDENCEIES)をご覧ください。
+
+
+## デスクトップアプリケーションによる利用
+
+**デスクトップアプリケーションを利用する際には、日本語（全角文字）を含まないパスにアプリケーションを配置してください。全角文字を含む場合に起動しないことがあります。**
+
+[releases](https://github.com/ndl-lab/ndlocr-lite/releases)からお使いのOS環境（Windows/Mac/Linux）に合ったファイルをダウンロードしてください。
+
+
+デスクトップアプリケーションの操作方法については[NDLOCR-Liteの使い方](https://lab.ndl.go.jp/data_set/ndlocrlite-usage/)、ビルド方法については[デスクトップアプリケーションの利用方法](./ndlocr-lite-gui/README.md)を参照してください。
+
+
+## Webアプリケーションによる利用
+
+ブラウザから利用できるWebアプリケーションを提供しています。画像またはPDFをアップロードするとOCR結果をテキスト・XML形式で取得・ダウンロードできます。
+
+### 必要環境
+
+- Python 3.10 以上
+- `requirements.txt` に記載のパッケージ（`fastapi`、`uvicorn`、`pypdfium2` 等を含む）
+
+### セットアップ
+
+```
+git clone https://github.com/ndl-lab/ndlocr-lite
+cd ndlocr-lite
+pip install -r requirements.txt
+```
+
+### 起動方法
+
+プロジェクトルートから以下のコマンドを実行します。
+
+```
+python -m uvicorn webapp.app:app
+```
+
+起動後、ブラウザで以下のURLにアクセスします。
+
+```
+http://localhost:8000
+```
+
+開発時に自動リロードを有効にする場合は `--reload` オプションを付けます。
+
+```
+python -m uvicorn webapp.app:app --reload
+```
+
+### 対応ファイル形式
+
+| 形式 | 拡張子 |
+|------|--------|
+| 画像 | JPEG, PNG, BMP, TIFF, JP2, WebP |
+| PDF  | .pdf（各ページを自動分割して処理） |
+
+ファイルサイズの上限は 50 MB です。
+
+
+次のgifアニメーションは、
+
+[国立国会図書館総務部総務課 編『国立国会図書館年報』昭和27年度,国立国会図書館,1954. 国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/3048008"](https://dl.ndl.go.jp/pid/3048008/1/24)

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NDLOCR-Lite Web</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>NDLOCR-Lite</h1>
+    <p class="subtitle">日本語古典籍 OCR — 画像・PDF から文字を読み取ります</p>
+  </header>
+
+  <main>
+    <!-- アップロードエリア -->
+    <div id="upload-area" class="card upload-card">
+      <div id="drop-zone" class="drop-zone">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+        <p>画像・PDF をドラッグ＆ドロップ<br>または</p>
+        <label class="file-btn">
+          ファイルを選択
+          <input type="file" id="file-input" accept="image/*,.pdf" multiple hidden>
+        </label>
+        <p class="hint">複数ファイル選択可 ／ PDF は各ページを自動分割</p>
+      </div>
+    </div>
+
+    <!-- ワークエリア (縦積み) -->
+    <div id="work-section" class="work-section hidden">
+
+      <!-- 上段: ファイルバー + プレビュー -->
+      <div class="card preview-card">
+        <div class="toolbar">
+          <div class="files-header">
+            <h2>プレビュー</h2>
+            <span id="file-count" class="file-count-badge">0 件</span>
+            <button id="add-btn" class="btn-icon" title="ファイル追加">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <input type="file" id="add-input" accept="image/*,.pdf" multiple hidden>
+          </div>
+          <div class="actions-inline">
+            <button id="ocr-btn" class="btn-primary">OCR 実行</button>
+            <button id="reset-btn" class="btn-secondary">リセット</button>
+          </div>
+        </div>
+
+        <!-- ファイルリスト (横チップ) -->
+        <div id="file-chips" class="file-chips"></div>
+
+        <!-- プレビュー本体 -->
+        <div id="preview-wrapper" class="preview-wrapper">
+          <img id="preview-img" src="" alt="プレビュー">
+          <!-- PDF レンダリング用 canvas -->
+          <canvas id="pdf-canvas" class="pdf-canvas hidden"></canvas>
+          <!-- PDF ページ送り -->
+          <div id="pdf-pager" class="pdf-pager hidden">
+            <button id="pdf-prev" class="btn-pager" title="前のページ">◀</button>
+            <span id="pdf-page-label" class="pdf-page-label">1 / 1</span>
+            <button id="pdf-next" class="btn-pager" title="次のページ">▶</button>
+          </div>
+          <!-- スキャンアニメーション -->
+          <div id="scan-overlay" class="scan-overlay hidden">
+            <div class="scan-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 下段: 結果 -->
+      <div class="card text-card">
+        <div class="result-header">
+          <h2>認識結果</h2>
+          <select id="page-select" class="page-select">
+            <option value="all">すべて</option>
+          </select>
+        </div>
+        <!-- 進捗バー -->
+        <div id="progress-bar-wrap" class="progress-bar-wrap hidden">
+          <div id="progress-bar" class="progress-bar"></div>
+          <span id="progress-label" class="progress-label">0 / 0</span>
+        </div>
+        <div id="result-placeholder" class="result-placeholder">
+          <p>「OCR 実行」を押すと、認識結果がここに表示されます</p>
+        </div>
+        <pre id="result-text" class="result-text hidden"></pre>
+        <button id="copy-btn" class="btn-secondary hidden">テキストをコピー</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>NDLOCR-Lite — National Diet Library OCR</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
