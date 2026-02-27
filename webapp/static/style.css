@@ -3,17 +3,18 @@
    ============================================ */
 
 :root {
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
-  --bg: #f8fafc;
+  --primary: #C26A4A;
+  --primary-hover: #A8593D;
+  --bg: #F7F4EF;
   --card-bg: #ffffff;
-  --text: #1e293b;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
+  --text: #2C2825;
+  --text-muted: #8A8178;
+  --border: #E6DFD7;
   --radius: 12px;
-  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
-  --scan-color: rgba(79, 70, 229, 0.35);
-  --danger: #ef4444;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --scan-color: rgba(194, 106, 74, 0.35);
+  --danger: #C9413B;
+  --accent: #6B8F71;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -63,10 +64,10 @@ main {
   cursor: pointer;
 }
 .drop-zone:hover,
-.drop-zone.drag-over { border-color: var(--primary); background: rgba(79, 70, 229, 0.04); }
+.drop-zone.drag-over { border-color: var(--primary); background: rgba(194, 106, 74, 0.04); }
 .drop-zone svg { margin-bottom: 0.75rem; color: var(--text-muted); }
 .drop-zone p { font-size: 0.9rem; line-height: 1.6; margin-bottom: 0.75rem; }
-.drop-zone .hint { font-size: 0.78rem; color: #94a3b8; margin-bottom: 0; }
+.drop-zone .hint { font-size: 0.78rem; color: #A8A099; margin-bottom: 0; }
 
 .file-btn {
   display: inline-block; padding: 0.5rem 1.25rem; font-size: 0.85rem; font-weight: 500;
@@ -102,7 +103,7 @@ main {
   font-size: 0.72rem;
   padding: 0.15rem 0.55rem;
   border-radius: 10px;
-  background: #e0e7ff;
+  background: #F2E6DE;
   color: var(--primary);
   font-weight: 600;
 }
@@ -119,7 +120,7 @@ main {
   background: transparent; cursor: pointer; color: var(--text-muted);
   transition: background 0.15s;
 }
-.btn-icon:hover { background: #f1f5f9; }
+.btn-icon:hover { background: #F0EBE5; }
 
 /* -------- File Chips (horizontal scrollable) -------- */
 .file-chips {
@@ -147,19 +148,19 @@ main {
   transition: all 0.15s;
   flex-shrink: 0;
 }
-.file-chip:hover { border-color: var(--primary); background: rgba(79, 70, 229, 0.04); }
+.file-chip:hover { border-color: var(--primary); background: rgba(194, 106, 74, 0.04); }
 .file-chip.active { border-color: var(--primary); background: var(--primary); color: #fff; }
 .file-chip .chip-badge {
   font-size: 0.65rem; padding: 0.05rem 0.35rem; border-radius: 4px;
   font-weight: 600;
 }
-.file-chip .chip-badge.pdf { background: #fef2f2; color: #dc2626; }
+.file-chip .chip-badge.pdf { background: #FBEAE9; color: #B83A35; }
 .file-chip.active .chip-badge.pdf { background: rgba(255,255,255,0.25); color: #fff; }
-.file-chip .chip-badge.img { background: #ecfdf5; color: #059669; }
+.file-chip .chip-badge.img { background: #E8F0E9; color: #4A7A52; }
 .file-chip.active .chip-badge.img { background: rgba(255,255,255,0.25); color: #fff; }
 .file-chip .chip-remove {
   border: none; background: none; cursor: pointer;
-  color: #94a3b8; font-size: 0.85rem; line-height: 1; padding: 0 1px;
+  color: #A8A099; font-size: 0.85rem; line-height: 1; padding: 0 1px;
 }
 .file-chip:hover .chip-remove { color: var(--danger); }
 .file-chip.active .chip-remove { color: rgba(255,255,255,0.7); }
@@ -170,7 +171,7 @@ main {
   position: relative;
   overflow: hidden;
   border-radius: 8px;
-  background: #f1f5f9;
+  background: #F0EBE5;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -258,7 +259,7 @@ main {
   border: 1px solid var(--border); border-radius: 8px;
   cursor: pointer; transition: background 0.2s;
 }
-.btn-secondary:hover { background: #f1f5f9; }
+.btn-secondary:hover { background: #F0EBE5; }
 
 /* -------- Result Header -------- */
 .result-header {
@@ -286,11 +287,11 @@ main {
 
 /* -------- Progress bar -------- */
 .progress-bar-wrap {
-  position: relative; height: 22px; background: #f1f5f9;
+  position: relative; height: 22px; background: #F0EBE5;
   border-radius: 6px; margin-bottom: 0.75rem; overflow: hidden;
 }
 .progress-bar {
-  height: 100%; background: linear-gradient(90deg, var(--primary), #818cf8);
+  height: 100%; background: linear-gradient(90deg, var(--primary), #D4956E);
   border-radius: 6px; width: 0%; transition: width 0.4s ease;
 }
 .progress-label {
@@ -307,7 +308,7 @@ main {
   white-space: pre-wrap; word-break: break-all;
   font-size: 0.9rem; line-height: 1.8;
   max-height: 400px; overflow-y: auto;
-  padding: 1rem; background: #f8fafc;
+  padding: 1rem; background: #FAF8F5;
   border-radius: 8px; border: 1px solid var(--border);
 }
 #copy-btn { margin-top: 0.75rem; width: 100%; }
@@ -328,5 +329,104 @@ footer {
   font-size: 0.8rem; color: var(--text-muted);
 }
 
+/* -------- Upload Divider -------- */
+.upload-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.25rem 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+.upload-divider::before,
+.upload-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* -------- Capture Button (upload area) -------- */
+.capture-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #C26A4A, #A8593D);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(194, 106, 74, 0.25);
+}
+.capture-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(194, 106, 74, 0.35);
+}
+.capture-btn:active { transform: scale(0.98); }
+.capture-btn svg { flex-shrink: 0; }
+
+/* -------- Capture Button (work area, small) -------- */
+.btn-capture-small {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #A8593D;
+  background: #FAF0EB;
+  border: 1px solid #E6CFC3;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn-capture-small:hover {
+  background: #F2E0D5;
+  border-color: #D4B5A3;
+}
+.btn-capture-small svg { flex-shrink: 0; }
+
 /* -------- Utility -------- */
 .hidden { display: none !important; }
+
+/* -------- Kbd (keyboard shortcut hints) -------- */
+kbd {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.72rem;
+  font-family: inherit;
+  color: var(--text);
+  background: #F0EBE5;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 0 1px 0 var(--border);
+  line-height: 1.4;
+}
+
+/* -------- Paste toast notification -------- */
+.paste-toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--text);
+  color: #fff;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+  z-index: 1000;
+}
+.paste-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

@@ -27,8 +27,19 @@
           ファイルを選択
           <input type="file" id="file-input" accept="image/*,.pdf" multiple hidden>
         </label>
-        <p class="hint">複数ファイル選択可 ／ PDF は各ページを自動分割</p>
+        <p class="hint">複数ファイル選択可 ／ PDF は各ページを自動分割 ／ <kbd>Ctrl</kbd>+<kbd>V</kbd> で画像貼り付け</p>
       </div>
+      <div class="upload-divider">
+        <span>または</span>
+      </div>
+      <button id="capture-btn" class="capture-btn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+          <circle cx="12" cy="13" r="4"/>
+        </svg>
+        画面をキャプチャしてOCR
+      </button>
+      <p class="hint" style="text-align:center; margin-top:0.5rem;">画面全体またはウィンドウを選んでキャプチャ</p>
     </div>
 
     <!-- ワークエリア (縦積み) -->
@@ -46,6 +57,13 @@
             <input type="file" id="add-input" accept="image/*,.pdf" multiple hidden>
           </div>
           <div class="actions-inline">
+            <button id="capture-btn-work" class="btn-capture-small" title="画面キャプチャ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+              キャプチャ
+            </button>
             <button id="ocr-btn" class="btn-primary">OCR 実行</button>
             <button id="reset-btn" class="btn-secondary">リセット</button>
           </div>
@@ -98,6 +116,7 @@
     <p>NDLOCR-Lite — National Diet Library OCR</p>
   </footer>
 
+  <div id="paste-toast" class="paste-toast">クリップボードから画像を貼り付けました</div>
   <script src="/static/script.js"></script>
 </body>
 </html>

@@ -64,8 +64,16 @@ TRANSLATIONS = {
         "en":"Next Image"
     },
     "main_cap_btn":{
-        "ja":"キャプチャモード",
-        "en":"Screen Capture Mode"
+        "ja":"キャプチャ",
+        "en":"Capture"
+    },
+    "main_capture_hint":{
+        "ja":"画面をドラッグして範囲を選択 → そのままOCRまたは入力に設定できます",
+        "en":"Drag on screen to select area → OCR directly or set as input"
+    },
+    "capturetool_upload_btn":{
+        "ja":"入力に設定",
+        "en":"Set as Input"
     },
     "main_customize_btn":{
         "ja":"出力形式の選択",

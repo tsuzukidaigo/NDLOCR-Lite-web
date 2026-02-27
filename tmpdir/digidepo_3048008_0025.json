@@ -1,0 +1,3612 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            415,
+            245
+          ],
+          [
+            415,
+            278
+          ],
+          [
+            864,
+            245
+          ],
+          [
+            864,
+            278
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "第8章職員、庁舍、財政、記念行事等",
+        "isTextline": "true",
+        "confidence": 0.948
+      },
+      {
+        "boundingBox": [
+          [
+            559,
+            347
+          ],
+          [
+            559,
+            367
+          ],
+          [
+            715,
+            347
+          ],
+          [
+            715,
+            367
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "1.職員",
+        "isTextline": "true",
+        "confidence": 0.899
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            420
+          ],
+          [
+            345,
+            437
+          ],
+          [
+            505,
+            420
+          ],
+          [
+            505,
+            437
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "A.司書職員の研修",
+        "isTextline": "true",
+        "confidence": 0.942
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            451
+          ],
+          [
+            344,
+            474
+          ],
+          [
+            956,
+            451
+          ],
+          [
+            956,
+            474
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "昭和26年度 (第5回) 研修に引続き、 昭和27年度 (第5回) 司書職員研修",
+        "isTextline": "true",
+        "confidence": 0.948
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            487
+          ],
+          [
+            329,
+            508
+          ],
+          [
+            943,
+            487
+          ],
+          [
+            943,
+            508
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を27年6月2日から28年4月10日まで320時間、研修生50名に実施した。",
+        "isTextline": "true",
+        "confidence": 0.945
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            523
+          ],
+          [
+            328,
+            544
+          ],
+          [
+            953,
+            523
+          ],
+          [
+            953,
+            544
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "本年度は、東京学芸大学の協力を得て、講師は、本館職員が專門分野の科目を",
+        "isTextline": "true",
+        "confidence": 0.946
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            558
+          ],
+          [
+            327,
+            580
+          ],
+          [
+            953,
+            558
+          ],
+          [
+            953,
+            580
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "担当した外、東京学芸大学の教授が担当した。本年度も單位科目ごとに試験を",
+        "isTextline": "true",
+        "confidence": 0.942
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            594
+          ],
+          [
+            328,
+            616
+          ],
+          [
+            954,
+            594
+          ],
+          [
+            954,
+            616
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "実施し、必修科目(11單位)選択科目(4單位)合わせて15單位以上の試験",
+        "isTextline": "true",
+        "confidence": 0.943
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            633
+          ],
+          [
+            327,
+            650
+          ],
+          [
+            554,
+            633
+          ],
+          [
+            554,
+            650
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "に合格した43名が修了した。",
+        "isTextline": "true",
+        "confidence": 0.925
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            665
+          ],
+          [
+            345,
+            686
+          ],
+          [
+            954,
+            665
+          ],
+          [
+            954,
+            686
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "研修の單位科目、講師等は、附表第5表国立国会図書館司書職員研修課程",
+        "isTextline": "true",
+        "confidence": 0.943
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            706
+          ],
+          [
+            327,
+            722
+          ],
+          [
+            493,
+            706
+          ],
+          [
+            493,
+            722
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一覽表の通りである。",
+        "isTextline": "true",
+        "confidence": 0.919
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            741
+          ],
+          [
+            344,
+            757
+          ],
+          [
+            505,
+            741
+          ],
+          [
+            505,
+            757
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "B.職員の健康管理",
+        "isTextline": "true",
+        "confidence": 0.94
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            773
+          ],
+          [
+            345,
+            792
+          ],
+          [
+            953,
+            773
+          ],
+          [
+            953,
+            792
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "毎週定日に医師を招いて職員の健康相談を行い、疾病の早期発見とその治療",
+        "isTextline": "true",
+        "confidence": 0.944
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            809
+          ],
+          [
+            326,
+            828
+          ],
+          [
+            952,
+            809
+          ],
+          [
+            952,
+            828
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "に努めたことは前年度と同様である。 この年度に処理した傷病者の延人数は",
+        "isTextline": "true",
+        "confidence": 0.939
+      },
+      {
+        "boundingBox": [
+          [
+            325,
+            845
+          ],
+          [
+            325,
+            862
+          ],
+          [
+            473,
+            845
+          ],
+          [
+            473,
+            862
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "4,913名に達した。",
+        "isTextline": "true",
+        "confidence": 0.914
+      },
+      {
+        "boundingBox": [
+          [
+            343,
+            878
+          ],
+          [
+            343,
+            896
+          ],
+          [
+            953,
+            878
+          ],
+          [
+            953,
+            896
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "6月に職員の定期健康診断を実施し、職員総数の99%にあたる559名を檢診",
+        "isTextline": "true",
+        "confidence": 0.937
+      },
+      {
+        "boundingBox": [
+          [
+            329,
+            914
+          ],
+          [
+            329,
+            932
+          ],
+          [
+            954,
+            914
+          ],
+          [
+            954,
+            932
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "し、その際発見された結核罹患職員51名については、健康相談医が療養指導",
+        "isTextline": "true",
+        "confidence": 0.943
+      },
+      {
+        "boundingBox": [
+          [
+            328,
+            950
+          ],
+          [
+            328,
+            968
+          ],
+          [
+            954,
+            950
+          ],
+          [
+            954,
+            968
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を行うとともに、これら職員の勤務を軽減し、あるいは休養を与える等健康恢",
+        "isTextline": "true",
+        "confidence": 0.945
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            987
+          ],
+          [
+            326,
+            1004
+          ],
+          [
+            545,
+            987
+          ],
+          [
+            545,
+            1004
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "復に必要な措置を実施した。",
+        "isTextline": "true",
+        "confidence": 0.932
+      },
+      {
+        "boundingBox": [
+          [
+            345,
+            1022
+          ],
+          [
+            345,
+            1039
+          ],
+          [
+            954,
+            1022
+          ],
+          [
+            954,
+            1039
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "予防接種法に基いて、6月には腸チフス、パラチフスの予防接種を全員に実",
+        "isTextline": "true",
+        "confidence": 0.94
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            1059
+          ],
+          [
+            326,
+            1074
+          ],
+          [
+            385,
+            1059
+          ],
+          [
+            385,
+            1074
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "施した。",
+        "isTextline": "true",
+        "confidence": 0.898
+      },
+      {
+        "boundingBox": [
+          [
+            344,
+            1094
+          ],
+          [
+            344,
+            1111
+          ],
+          [
+            595,
+            1094
+          ],
+          [
+            595,
+            1111
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "C.職員の共済組合の利用状況",
+        "isTextline": "true",
+        "confidence": 0.929
+      },
+      {
+        "boundingBox": [
+          [
+            347,
+            1129
+          ],
+          [
+            347,
+            1146
+          ],
+          [
+            952,
+            1129
+          ],
+          [
+            952,
+            1146
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "この年度における本館職員の共済組合療養費その他の給付の利用者は、その",
+        "isTextline": "true",
+        "confidence": 0.94
+      },
+      {
+        "boundingBox": [
+          [
+            330,
+            1164
+          ],
+          [
+            330,
+            1182
+          ],
+          [
+            953,
+            1164
+          ],
+          [
+            953,
+            1182
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "家族を含め延べ4,142人、給付金は総計3,278677円であつた。前年度の利用",
+        "isTextline": "true",
+        "confidence": 0.94
+      },
+      {
+        "boundingBox": [
+          [
+            1108,
+            190
+          ],
+          [
+            1108,
+            215
+          ],
+          [
+            1736,
+            190
+          ],
+          [
+            1736,
+            215
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "延人員668人、給付金総計503,196円に比べれば、利用者、給付金ともに6倍",
+        "isTextline": "true",
+        "confidence": 0.952
+      },
+      {
+        "boundingBox": [
+          [
+            1107,
+            226
+          ],
+          [
+            1107,
+            251
+          ],
+          [
+            1736,
+            226
+          ],
+          [
+            1736,
+            251
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "を越す激増を示した。利用者及び療養費その他の給付額を科目別に示せば次表",
+        "isTextline": "true",
+        "confidence": 0.947
+      },
+      {
+        "boundingBox": [
+          [
+            1108,
+            262
+          ],
+          [
+            1108,
+            279
+          ],
+          [
+            1220,
+            262
+          ],
+          [
+            1220,
+            279
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の通りである。",
+        "isTextline": "true",
+        "confidence": 0.917
+      },
+      {
+        "boundingBox": [
+          [
+            1259,
+            300
+          ],
+          [
+            1259,
+            320
+          ],
+          [
+            1583,
+            300
+          ],
+          [
+            1583,
+            320
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "療養費その他支給額調書(昭和27年度)",
+        "isTextline": "true",
+        "confidence": 0.934
+      },
+      {
+        "boundingBox": [
+          [
+            1118,
+            731
+          ],
+          [
+            1118,
+            753
+          ],
+          [
+            1730,
+            731
+          ],
+          [
+            1730,
+            753
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "甲種組合員に対する長期給付は退職者及び甲種組合員から乙種組合員になつ",
+        "isTextline": "true",
+        "confidence": 0.937
+      },
+      {
+        "boundingBox": [
+          [
+            1099,
+            767
+          ],
+          [
+            1099,
+            785
+          ],
+          [
+            1341,
+            767
+          ],
+          [
+            1341,
+            785
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "た者を合わせ 48 件であつた。",
+        "isTextline": "true",
+        "confidence": 0.929
+      },
+      {
+        "boundingBox": [
+          [
+            1113,
+            803
+          ],
+          [
+            1113,
+            825
+          ],
+          [
+            1728,
+            803
+          ],
+          [
+            1728,
+            825
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "組合員に対する共済組合貸付金は、この年度内の貸付2,544,790円、前年度",
+        "isTextline": "true",
+        "confidence": 0.946
+      },
+      {
+        "boundingBox": [
+          [
+            1098,
+            839
+          ],
+          [
+            1098,
+            860
+          ],
+          [
+            1728,
+            839
+          ],
+          [
+            1728,
+            860
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "からの貸付繰越金が744,950円であつた。このうち年度内返済額が2,410,590",
+        "isTextline": "true",
+        "confidence": 0.944
+      },
+      {
+        "boundingBox": [
+          [
+            1096,
+            874
+          ],
+          [
+            1096,
+            897
+          ],
+          [
+            1726,
+            874
+          ],
+          [
+            1726,
+            897
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "円で879.150円が翌年度に繰越された。これを前年度内貸付",
+        "isTextline": "true",
+        "confidence": 0.947
+      },
+      {
+        "boundingBox": [
+          [
+            1095,
+            910
+          ],
+          [
+            1095,
+            931
+          ],
+          [
+            1591,
+            910
+          ],
+          [
+            1591,
+            931
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "金額において約600,000円増加した外大きな変化はなかつた。",
+        "isTextline": "true",
+        "confidence": 0.939
+      },
+      {
+        "boundingBox": [
+          [
+            1113,
+            947
+          ],
+          [
+            1113,
+            968
+          ],
+          [
+            1724,
+            947
+          ],
+          [
+            1724,
+            968
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "以上の外、病院への入院、療養所、宿泊所の利用等、厚生施設の利用者も相",
+        "isTextline": "true",
+        "confidence": 0.947
+      },
+      {
+        "boundingBox": [
+          [
+            1095,
+            982
+          ],
+          [
+            1095,
+            999
+          ],
+          [
+            1245,
+            982
+          ],
+          [
+            1245,
+            999
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "当の多数に上つた。",
+        "isTextline": "true",
+        "confidence": 0.924
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            1018
+          ],
+          [
+            1110,
+            1035
+          ],
+          [
+            1348,
+            1018
+          ],
+          [
+            1348,
+            1035
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "D.職員のレクリエーション",
+        "isTextline": "true",
+        "confidence": 0.931
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            1053
+          ],
+          [
+            1110,
+            1075
+          ],
+          [
+            1722,
+            1053
+          ],
+          [
+            1722,
+            1075
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "昭和27年度における職員のレクリエーシンとして、次の通り海の家の開",
+        "isTextline": "true",
+        "confidence": 0.94
+      },
+      {
+        "boundingBox": [
+          [
+            1091,
+            1089
+          ],
+          [
+            1091,
+            1109
+          ],
+          [
+            1511,
+            1089
+          ],
+          [
+            1511,
+            1109
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "設、運動会、文化祭、映画会(16mm)等を行つた。",
+        "isTextline": "true",
+        "confidence": 0.929
+      },
+      {
+        "boundingBox": [
+          [
+            1108,
+            1125
+          ],
+          [
+            1108,
+            1146
+          ],
+          [
+            1719,
+            1125
+          ],
+          [
+            1719,
+            1146
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "海の家7月1日から8月31日までの2箇月間、神奈川縣逗子町に「海の",
+        "isTextline": "true",
+        "confidence": 0.944
+      },
+      {
+        "boundingBox": [
+          [
+            1090,
+            1161
+          ],
+          [
+            1090,
+            1183
+          ],
+          [
+            1719,
+            1161
+          ],
+          [
+            1719,
+            1183
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "家」を開設した。利用者は職員及びその家族であり、宿泊利用者323名、日帰",
+        "isTextline": "true",
+        "confidence": 0.943
+      },
+      {
+        "boundingBox": [
+          [
+            1124,
+            353
+          ],
+          [
+            1124,
+            382
+          ],
+          [
+            1235,
+            353
+          ],
+          [
+            1235,
+            382
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "科 目",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1283,
+            338
+          ],
+          [
+            1283,
+            366
+          ],
+          [
+            1394,
+            338
+          ],
+          [
+            1394,
+            366
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "組合員",
+        "isTextline": "true",
+        "confidence": 0.891
+      },
+      {
+        "boundingBox": [
+          [
+            1262,
+            373
+          ],
+          [
+            1262,
+            397
+          ],
+          [
+            1308,
+            373
+          ],
+          [
+            1308,
+            397
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "員数",
+        "isTextline": "true",
+        "confidence": 0.834
+      },
+      {
+        "boundingBox": [
+          [
+            1318,
+            373
+          ],
+          [
+            1318,
+            398
+          ],
+          [
+            1410,
+            373
+          ],
+          [
+            1410,
+            398
+          ]
+        ],
+        "id": 44,
+        "isVertical": "true",
+        "text": "給付金額",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1099,
+            425
+          ],
+          [
+            1099,
+            454
+          ],
+          [
+            1133,
+            425
+          ],
+          [
+            1133,
+            454
+          ]
+        ],
+        "id": 45,
+        "isVertical": "true",
+        "text": "保",
+        "isTextline": "true",
+        "confidence": 0.344
+      },
+      {
+        "boundingBox": [
+          [
+            1098,
+            455
+          ],
+          [
+            1098,
+            483
+          ],
+          [
+            1133,
+            455
+          ],
+          [
+            1133,
+            483
+          ]
+        ],
+        "id": 46,
+        "isVertical": "true",
+        "text": "健",
+        "isTextline": "true",
+        "confidence": 0.292
+      },
+      {
+        "boundingBox": [
+          [
+            1098,
+            484
+          ],
+          [
+            1098,
+            518
+          ],
+          [
+            1133,
+            484
+          ],
+          [
+            1133,
+            518
+          ]
+        ],
+        "id": 47,
+        "isVertical": "true",
+        "text": "給{",
+        "isTextline": "true",
+        "confidence": 0.271
+      },
+      {
+        "boundingBox": [
+          [
+            1095,
+            423
+          ],
+          [
+            1095,
+            552
+          ],
+          [
+            1135,
+            423
+          ],
+          [
+            1135,
+            552
+          ]
+        ],
+        "id": 48,
+        "isVertical": "true",
+        "text": "保健給付",
+        "isTextline": "true",
+        "confidence": 0.36
+      },
+      {
+        "boundingBox": [
+          [
+            1096,
+            581
+          ],
+          [
+            1096,
+            665
+          ],
+          [
+            1131,
+            581
+          ],
+          [
+            1131,
+            665
+          ]
+        ],
+        "id": 49,
+        "isVertical": "true",
+        "text": "諸手当",
+        "isTextline": "true",
+        "confidence": 0.503
+      },
+      {
+        "boundingBox": [
+          [
+            1226,
+            405
+          ],
+          [
+            1226,
+            430
+          ],
+          [
+            1255,
+            405
+          ],
+          [
+            1255,
+            430
+          ]
+        ],
+        "id": 50,
+        "isVertical": "true",
+        "text": "料",
+        "isTextline": "true",
+        "confidence": 0.386
+      },
+      {
+        "boundingBox": [
+          [
+            1225,
+            427
+          ],
+          [
+            1225,
+            453
+          ],
+          [
+            1255,
+            427
+          ],
+          [
+            1255,
+            453
+          ]
+        ],
+        "id": 51,
+        "isVertical": "true",
+        "text": "料",
+        "isTextline": "true",
+        "confidence": 0.292
+      },
+      {
+        "boundingBox": [
+          [
+            1133,
+            404
+          ],
+          [
+            1133,
+            432
+          ],
+          [
+            1164,
+            404
+          ],
+          [
+            1164,
+            432
+          ]
+        ],
+        "id": 52,
+        "isVertical": "true",
+        "text": "内",
+        "isTextline": "true",
+        "confidence": 0.291
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            492
+          ],
+          [
+            1131,
+            527
+          ],
+          [
+            1256,
+            492
+          ],
+          [
+            1256,
+            527
+          ]
+        ],
+        "id": 53,
+        "isVertical": "true",
+        "text": "皮膚科",
+        "isTextline": "true",
+        "confidence": 0.504
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            517
+          ],
+          [
+            1131,
+            549
+          ],
+          [
+            1254,
+            517
+          ],
+          [
+            1254,
+            549
+          ]
+        ],
+        "id": 54,
+        "isVertical": "true",
+        "text": "産婦人科",
+        "isTextline": "true",
+        "confidence": 0.608
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            540
+          ],
+          [
+            1131,
+            572
+          ],
+          [
+            1254,
+            540
+          ],
+          [
+            1254,
+            572
+          ]
+        ],
+        "id": 55,
+        "isVertical": "true",
+        "text": "歯科",
+        "isTextline": "true",
+        "confidence": 0.55
+      },
+      {
+        "boundingBox": [
+          [
+            1130,
+            468
+          ],
+          [
+            1130,
+            505
+          ],
+          [
+            1256,
+            468
+          ],
+          [
+            1256,
+            505
+          ]
+        ],
+        "id": 56,
+        "isVertical": "true",
+        "text": "眼科",
+        "isTextline": "true",
+        "confidence": 0.404
+      },
+      {
+        "boundingBox": [
+          [
+            1129,
+            445
+          ],
+          [
+            1129,
+            481
+          ],
+          [
+            1257,
+            445
+          ],
+          [
+            1257,
+            481
+          ]
+        ],
+        "id": 57,
+        "isVertical": "true",
+        "text": "年 県 科",
+        "isTextline": "true",
+        "confidence": 0.457
+      },
+      {
+        "boundingBox": [
+          [
+            1128,
+            401
+          ],
+          [
+            1128,
+            434
+          ],
+          [
+            1259,
+            401
+          ],
+          [
+            1259,
+            434
+          ]
+        ],
+        "id": 58,
+        "isVertical": "true",
+        "text": "内科",
+        "isTextline": "true",
+        "confidence": 0.439
+      },
+      {
+        "boundingBox": [
+          [
+            1126,
+            421
+          ],
+          [
+            1126,
+            458
+          ],
+          [
+            1258,
+            421
+          ],
+          [
+            1258,
+            458
+          ]
+        ],
+        "id": 59,
+        "isVertical": "true",
+        "text": "外 科",
+        "isTextline": "true",
+        "confidence": 0.382
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            575
+          ],
+          [
+            1131,
+            606
+          ],
+          [
+            1255,
+            575
+          ],
+          [
+            1255,
+            606
+          ]
+        ],
+        "id": 60,
+        "isVertical": "true",
+        "text": "分 娩 費",
+        "isTextline": "true",
+        "confidence": 0.643
+      },
+      {
+        "boundingBox": [
+          [
+            1131,
+            598
+          ],
+          [
+            1131,
+            630
+          ],
+          [
+            1254,
+            598
+          ],
+          [
+            1254,
+            630
+          ]
+        ],
+        "id": 61,
+        "isVertical": "true",
+        "text": "哺育手 ",
+        "isTextline": "true",
+        "confidence": 0.597
+      },
+      {
+        "boundingBox": [
+          [
+            1130,
+            620
+          ],
+          [
+            1130,
+            652
+          ],
+          [
+            1254,
+            620
+          ],
+          [
+            1254,
+            652
+          ]
+        ],
+        "id": 62,
+        "isVertical": "true",
+        "text": "理 葬 料",
+        "isTextline": "true",
+        "confidence": 0.542
+      },
+      {
+        "boundingBox": [
+          [
+            1129,
+            643
+          ],
+          [
+            1129,
+            675
+          ],
+          [
+            1254,
+            643
+          ],
+          [
+            1254,
+            675
+          ]
+        ],
+        "id": 63,
+        "isVertical": "true",
+        "text": "その他",
+        "isTextline": "true",
+        "confidence": 0.597
+      },
+      {
+        "boundingBox": [
+          [
+            1160,
+            682
+          ],
+          [
+            1160,
+            706
+          ],
+          [
+            1191,
+            682
+          ],
+          [
+            1191,
+            706
+          ]
+        ],
+        "id": 64,
+        "isVertical": "true",
+        "text": "計",
+        "isTextline": "true",
+        "confidence": 0.575
+      },
+      {
+        "boundingBox": [
+          [
+            1278,
+            429
+          ],
+          [
+            1278,
+            452
+          ],
+          [
+            1309,
+            429
+          ],
+          [
+            1309,
+            452
+          ]
+        ],
+        "id": 65,
+        "isVertical": "true",
+        "text": "108",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            1277,
+            452
+          ],
+          [
+            1277,
+            475
+          ],
+          [
+            1309,
+            452
+          ],
+          [
+            1309,
+            475
+          ]
+        ],
+        "id": 66,
+        "isVertical": "true",
+        "text": "183",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            1275,
+            406
+          ],
+          [
+            1275,
+            429
+          ],
+          [
+            1308,
+            406
+          ],
+          [
+            1308,
+            429
+          ]
+        ],
+        "id": 67,
+        "isVertical": "true",
+        "text": "885",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            1275,
+            476
+          ],
+          [
+            1275,
+            498
+          ],
+          [
+            1309,
+            476
+          ],
+          [
+            1309,
+            498
+          ]
+        ],
+        "id": 68,
+        "isVertical": "true",
+        "text": "'111",
+        "isTextline": "true",
+        "confidence": 0.792
+      },
+      {
+        "boundingBox": [
+          [
+            1276,
+            499
+          ],
+          [
+            1276,
+            522
+          ],
+          [
+            1308,
+            499
+          ],
+          [
+            1308,
+            522
+          ]
+        ],
+        "id": 69,
+        "isVertical": "true",
+        "text": "138",
+        "isTextline": "true",
+        "confidence": 0.807
+      },
+      {
+        "boundingBox": [
+          [
+            1281,
+            523
+          ],
+          [
+            1281,
+            545
+          ],
+          [
+            1308,
+            523
+          ],
+          [
+            1308,
+            545
+          ]
+        ],
+        "id": 70,
+        "isVertical": "true",
+        "text": "16",
+        "isTextline": "true",
+        "confidence": 0.747
+      },
+      {
+        "boundingBox": [
+          [
+            1274,
+            545
+          ],
+          [
+            1274,
+            568
+          ],
+          [
+            1309,
+            545
+          ],
+          [
+            1309,
+            568
+          ]
+        ],
+        "id": 71,
+        "isVertical": "true",
+        "text": "596",
+        "isTextline": "true",
+        "confidence": 0.776
+      },
+      {
+        "boundingBox": [
+          [
+            1288,
+            580
+          ],
+          [
+            1288,
+            604
+          ],
+          [
+            1310,
+            580
+          ],
+          [
+            1310,
+            604
+          ]
+        ],
+        "id": 72,
+        "isVertical": "true",
+        "text": "2",
+        "isTextline": "true",
+        "confidence": 0.719
+      },
+      {
+        "boundingBox": [
+          [
+            1288,
+            602
+          ],
+          [
+            1288,
+            626
+          ],
+          [
+            1309,
+            602
+          ],
+          [
+            1309,
+            626
+          ]
+        ],
+        "id": 73,
+        "isVertical": "true",
+        "text": "3",
+        "isTextline": "true",
+        "confidence": 0.734
+      },
+      {
+        "boundingBox": [
+          [
+            1287,
+            626
+          ],
+          [
+            1287,
+            649
+          ],
+          [
+            1308,
+            626
+          ],
+          [
+            1308,
+            649
+          ]
+        ],
+        "id": 74,
+        "isVertical": "true",
+        "text": "1",
+        "isTextline": "true",
+        "confidence": 0.678
+      },
+      {
+        "boundingBox": [
+          [
+            1282,
+            649
+          ],
+          [
+            1282,
+            672
+          ],
+          [
+            1309,
+            649
+          ],
+          [
+            1309,
+            672
+          ]
+        ],
+        "id": 75,
+        "isVertical": "true",
+        "text": "15",
+        "isTextline": "true",
+        "confidence": 0.754
+      },
+      {
+        "boundingBox": [
+          [
+            1256,
+            681
+          ],
+          [
+            1256,
+            706
+          ],
+          [
+            1310,
+            681
+          ],
+          [
+            1310,
+            706
+          ]
+        ],
+        "id": 76,
+        "isVertical": "true",
+        "text": "2,059",
+        "isTextline": "true",
+        "confidence": 0.723
+      },
+      {
+        "boundingBox": [
+          [
+            1317,
+            406
+          ],
+          [
+            1317,
+            430
+          ],
+          [
+            1416,
+            406
+          ],
+          [
+            1416,
+            430
+          ]
+        ],
+        "id": 77,
+        "isVertical": "true",
+        "text": "1,124,902.43",
+        "isTextline": "true",
+        "confidence": 0.847
+      },
+      {
+        "boundingBox": [
+          [
+            1339,
+            500
+          ],
+          [
+            1339,
+            524
+          ],
+          [
+            1418,
+            500
+          ],
+          [
+            1418,
+            524
+          ]
+        ],
+        "id": 78,
+        "isVertical": "true",
+        "text": "65,010.75",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1338,
+            523
+          ],
+          [
+            1338,
+            547
+          ],
+          [
+            1418,
+            523
+          ],
+          [
+            1418,
+            547
+          ]
+        ],
+        "id": 79,
+        "isVertical": "true",
+        "text": "20,901.50",
+        "isTextline": "true",
+        "confidence": 0.876
+      },
+      {
+        "boundingBox": [
+          [
+            1337,
+            476
+          ],
+          [
+            1337,
+            501
+          ],
+          [
+            1418,
+            476
+          ],
+          [
+            1418,
+            501
+          ]
+        ],
+        "id": 80,
+        "isVertical": "true",
+        "text": "54,998.75",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1334,
+            453
+          ],
+          [
+            1334,
+            477
+          ],
+          [
+            1418,
+            453
+          ],
+          [
+            1418,
+            477
+          ]
+        ],
+        "id": 81,
+        "isVertical": "true",
+        "text": "127,354.50",
+        "isTextline": "true",
+        "confidence": 0.874
+      },
+      {
+        "boundingBox": [
+          [
+            1334,
+            546
+          ],
+          [
+            1334,
+            570
+          ],
+          [
+            1417,
+            546
+          ],
+          [
+            1417,
+            570
+          ]
+        ],
+        "id": 82,
+        "isVertical": "true",
+        "text": "565,691.50",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1333,
+            430
+          ],
+          [
+            1333,
+            454
+          ],
+          [
+            1418,
+            430
+          ],
+          [
+            1418,
+            454
+          ]
+        ],
+        "id": 83,
+        "isVertical": "true",
+        "text": "103,971.00",
+        "isTextline": "true",
+        "confidence": 0.868
+      },
+      {
+        "boundingBox": [
+          [
+            1343,
+            603
+          ],
+          [
+            1343,
+            628
+          ],
+          [
+            1416,
+            603
+          ],
+          [
+            1416,
+            628
+          ]
+        ],
+        "id": 84,
+        "isVertical": "true",
+        "text": "4,800.00",
+        "isTextline": "true",
+        "confidence": 0.872
+      },
+      {
+        "boundingBox": [
+          [
+            1340,
+            580
+          ],
+          [
+            1340,
+            604
+          ],
+          [
+            1417,
+            580
+          ],
+          [
+            1417,
+            604
+          ]
+        ],
+        "id": 85,
+        "isVertical": "true",
+        "text": "17,900.00",
+        "isTextline": "true",
+        "confidence": 0.875
+      },
+      {
+        "boundingBox": [
+          [
+            1338,
+            626
+          ],
+          [
+            1338,
+            650
+          ],
+          [
+            1415,
+            626
+          ],
+          [
+            1415,
+            650
+          ]
+        ],
+        "id": 86,
+        "isVertical": "true",
+        "text": "12,600.00",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1336,
+            649
+          ],
+          [
+            1336,
+            673
+          ],
+          [
+            1415,
+            649
+          ],
+          [
+            1415,
+            673
+          ]
+        ],
+        "id": 87,
+        "isVertical": "true",
+        "text": "74,843.00",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1311,
+            683
+          ],
+          [
+            1311,
+            707
+          ],
+          [
+            1415,
+            683
+          ],
+          [
+            1415,
+            707
+          ]
+        ],
+        "id": 88,
+        "isVertical": "true",
+        "text": "2,172,973.43",
+        "isTextline": "true",
+        "confidence": 0.79
+      },
+      {
+        "boundingBox": [
+          [
+            1443,
+            340
+          ],
+          [
+            1443,
+            368
+          ],
+          [
+            1554,
+            340
+          ],
+          [
+            1554,
+            368
+          ]
+        ],
+        "id": 89,
+        "isVertical": "true",
+        "text": "家 族",
+        "isTextline": "true",
+        "confidence": 0.861
+      },
+      {
+        "boundingBox": [
+          [
+            1641,
+            345
+          ],
+          [
+            1641,
+            368
+          ],
+          [
+            1671,
+            345
+          ],
+          [
+            1671,
+            368
+          ]
+        ],
+        "id": 90,
+        "isVertical": "true",
+        "text": "註",
+        "isTextline": "true",
+        "confidence": 0.811
+      },
+      {
+        "boundingBox": [
+          [
+            1422,
+            375
+          ],
+          [
+            1422,
+            399
+          ],
+          [
+            1466,
+            375
+          ],
+          [
+            1466,
+            399
+          ]
+        ],
+        "id": 91,
+        "isVertical": "true",
+        "text": "員数",
+        "isTextline": "true",
+        "confidence": 0.857
+      },
+      {
+        "boundingBox": [
+          [
+            1419,
+            407
+          ],
+          [
+            1419,
+            431
+          ],
+          [
+            1468,
+            407
+          ],
+          [
+            1468,
+            431
+          ]
+        ],
+        "id": 92,
+        "isVertical": "true",
+        "text": "1,091",
+        "isTextline": "true",
+        "confidence": 0.841
+      },
+      {
+        "boundingBox": [
+          [
+            1442,
+            432
+          ],
+          [
+            1442,
+            453
+          ],
+          [
+            1468,
+            432
+          ],
+          [
+            1468,
+            453
+          ]
+        ],
+        "id": 93,
+        "isVertical": "true",
+        "text": "96",
+        "isTextline": "true",
+        "confidence": 0.802
+      },
+      {
+        "boundingBox": [
+          [
+            1436,
+            454
+          ],
+          [
+            1436,
+            477
+          ],
+          [
+            1468,
+            454
+          ],
+          [
+            1468,
+            477
+          ]
+        ],
+        "id": 94,
+        "isVertical": "true",
+        "text": "230",
+        "isTextline": "true",
+        "confidence": 0.825
+      },
+      {
+        "boundingBox": [
+          [
+            1436,
+            478
+          ],
+          [
+            1436,
+            501
+          ],
+          [
+            1467,
+            478
+          ],
+          [
+            1467,
+            501
+          ]
+        ],
+        "id": 95,
+        "isVertical": "true",
+        "text": "114",
+        "isTextline": "true",
+        "confidence": 0.839
+      },
+      {
+        "boundingBox": [
+          [
+            1442,
+            502
+          ],
+          [
+            1442,
+            523
+          ],
+          [
+            1467,
+            502
+          ],
+          [
+            1467,
+            523
+          ]
+        ],
+        "id": 96,
+        "isVertical": "true",
+        "text": "88",
+        "isTextline": "true",
+        "confidence": 0.832
+      },
+      {
+        "boundingBox": [
+          [
+            1442,
+            525
+          ],
+          [
+            1442,
+            547
+          ],
+          [
+            1467,
+            525
+          ],
+          [
+            1467,
+            547
+          ]
+        ],
+        "id": 97,
+        "isVertical": "true",
+        "text": "71",
+        "isTextline": "true",
+        "confidence": 0.816
+      },
+      {
+        "boundingBox": [
+          [
+            1436,
+            548
+          ],
+          [
+            1436,
+            570
+          ],
+          [
+            1466,
+            548
+          ],
+          [
+            1466,
+            570
+          ]
+        ],
+        "id": 98,
+        "isVertical": "true",
+        "text": "339",
+        "isTextline": "true",
+        "confidence": 0.824
+      },
+      {
+        "boundingBox": [
+          [
+            1441,
+            582
+          ],
+          [
+            1441,
+            604
+          ],
+          [
+            1467,
+            582
+          ],
+          [
+            1467,
+            604
+          ]
+        ],
+        "id": 99,
+        "isVertical": "true",
+        "text": "22",
+        "isTextline": "true",
+        "confidence": 0.809
+      },
+      {
+        "boundingBox": [
+          [
+            1441,
+            605
+          ],
+          [
+            1441,
+            627
+          ],
+          [
+            1466,
+            605
+          ],
+          [
+            1466,
+            627
+          ]
+        ],
+        "id": 100,
+        "isVertical": "true",
+        "text": "22",
+        "isTextline": "true",
+        "confidence": 0.81
+      },
+      {
+        "boundingBox": [
+          [
+            1442,
+            629
+          ],
+          [
+            1442,
+            651
+          ],
+          [
+            1466,
+            629
+          ],
+          [
+            1466,
+            651
+          ]
+        ],
+        "id": 101,
+        "isVertical": "true",
+        "text": "10",
+        "isTextline": "true",
+        "confidence": 0.805
+      },
+      {
+        "boundingBox": [
+          [
+            1446,
+            652
+          ],
+          [
+            1446,
+            673
+          ],
+          [
+            1466,
+            652
+          ],
+          [
+            1466,
+            673
+          ]
+        ],
+        "id": 102,
+        "isVertical": "true",
+        "text": "(。",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            1417,
+            684
+          ],
+          [
+            1417,
+            708
+          ],
+          [
+            1466,
+            684
+          ],
+          [
+            1466,
+            708
+          ]
+        ],
+        "id": 103,
+        "isVertical": "true",
+        "text": "2,083",
+        "isTextline": "true",
+        "confidence": 0.822
+      },
+      {
+        "boundingBox": [
+          [
+            1477,
+            376
+          ],
+          [
+            1477,
+            401
+          ],
+          [
+            1570,
+            376
+          ],
+          [
+            1570,
+            401
+          ]
+        ],
+        "id": 104,
+        "isVertical": "true",
+        "text": "給付金額",
+        "isTextline": "true",
+        "confidence": 0.893
+      },
+      {
+        "boundingBox": [
+          [
+            1581,
+            377
+          ],
+          [
+            1581,
+            402
+          ],
+          [
+            1624,
+            377
+          ],
+          [
+            1624,
+            402
+          ]
+        ],
+        "id": 105,
+        "isVertical": "true",
+        "text": "員数",
+        "isTextline": "true",
+        "confidence": 0.852
+      },
+      {
+        "boundingBox": [
+          [
+            1500,
+            432
+          ],
+          [
+            1500,
+            456
+          ],
+          [
+            1576,
+            432
+          ],
+          [
+            1576,
+            456
+          ]
+        ],
+        "id": 106,
+        "isVertical": "true",
+        "text": "72,355.38",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1500,
+            454
+          ],
+          [
+            1500,
+            479
+          ],
+          [
+            1577,
+            454
+          ],
+          [
+            1577,
+            479
+          ]
+        ],
+        "id": 107,
+        "isVertical": "true",
+        "text": "85,588.75",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1499,
+            478
+          ],
+          [
+            1499,
+            502
+          ],
+          [
+            1577,
+            478
+          ],
+          [
+            1577,
+            502
+          ]
+        ],
+        "id": 108,
+        "isVertical": "true",
+        "text": "35,076.50",
+        "isTextline": "true",
+        "confidence": 0.888
+      },
+      {
+        "boundingBox": [
+          [
+            1498,
+            502
+          ],
+          [
+            1498,
+            526
+          ],
+          [
+            1576,
+            502
+          ],
+          [
+            1576,
+            526
+          ]
+        ],
+        "id": 109,
+        "isVertical": "true",
+        "text": "22,913.50",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            1498,
+            525
+          ],
+          [
+            1498,
+            549
+          ],
+          [
+            1576,
+            525
+          ],
+          [
+            1576,
+            549
+          ]
+        ],
+        "id": 110,
+        "isVertical": "true",
+        "text": "50,762.25",
+        "isTextline": "true",
+        "confidence": 0.885
+      },
+      {
+        "boundingBox": [
+          [
+            1493,
+            409
+          ],
+          [
+            1493,
+            433
+          ],
+          [
+            1572,
+            409
+          ],
+          [
+            1572,
+            433
+          ]
+        ],
+        "id": 111,
+        "isVertical": "true",
+        "text": "417,059.4",
+        "isTextline": "true",
+        "confidence": 0.866
+      },
+      {
+        "boundingBox": [
+          [
+            1493,
+            548
+          ],
+          [
+            1493,
+            572
+          ],
+          [
+            1576,
+            548
+          ],
+          [
+            1576,
+            572
+          ]
+        ],
+        "id": 112,
+        "isVertical": "true",
+        "text": "169,862.80",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1575,
+            409
+          ],
+          [
+            1575,
+            434
+          ],
+          [
+            1628,
+            409
+          ],
+          [
+            1628,
+            434
+          ]
+        ],
+        "id": 113,
+        "isVertical": "true",
+        "text": "1,976",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            1596,
+            457
+          ],
+          [
+            1596,
+            480
+          ],
+          [
+            1627,
+            457
+          ],
+          [
+            1627,
+            480
+          ]
+        ],
+        "id": 114,
+        "isVertical": "true",
+        "text": "413",
+        "isTextline": "true",
+        "confidence": 0.826
+      },
+      {
+        "boundingBox": [
+          [
+            1595,
+            434
+          ],
+          [
+            1595,
+            457
+          ],
+          [
+            1627,
+            434
+          ],
+          [
+            1627,
+            457
+          ]
+        ],
+        "id": 115,
+        "isVertical": "true",
+        "text": "204",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            1596,
+            481
+          ],
+          [
+            1596,
+            503
+          ],
+          [
+            1627,
+            481
+          ],
+          [
+            1627,
+            503
+          ]
+        ],
+        "id": 116,
+        "isVertical": "true",
+        "text": "226",
+        "isTextline": "true",
+        "confidence": 0.829
+      },
+      {
+        "boundingBox": [
+          [
+            1600,
+            526
+          ],
+          [
+            1600,
+            549
+          ],
+          [
+            1626,
+            526
+          ],
+          [
+            1626,
+            549
+          ]
+        ],
+        "id": 117,
+        "isVertical": "true",
+        "text": "87",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            1596,
+            504
+          ],
+          [
+            1596,
+            526
+          ],
+          [
+            1627,
+            504
+          ],
+          [
+            1627,
+            526
+          ]
+        ],
+        "id": 118,
+        "isVertical": "true",
+        "text": "226",
+        "isTextline": "true",
+        "confidence": 0.828
+      },
+      {
+        "boundingBox": [
+          [
+            1597,
+            550
+          ],
+          [
+            1597,
+            572
+          ],
+          [
+            1626,
+            550
+          ],
+          [
+            1626,
+            572
+          ]
+        ],
+        "id": 119,
+        "isVertical": "true",
+        "text": "935",
+        "isTextline": "true",
+        "confidence": 0.814
+      },
+      {
+        "boundingBox": [
+          [
+            1635,
+            378
+          ],
+          [
+            1635,
+            403
+          ],
+          [
+            1727,
+            378
+          ],
+          [
+            1727,
+            403
+          ]
+        ],
+        "id": 120,
+        "isVertical": "true",
+        "text": "給付金額",
+        "isTextline": "true",
+        "confidence": 0.889
+      },
+      {
+        "boundingBox": [
+          [
+            1636,
+            411
+          ],
+          [
+            1636,
+            435
+          ],
+          [
+            1741,
+            411
+          ],
+          [
+            1741,
+            435
+          ]
+        ],
+        "id": 121,
+        "isVertical": "true",
+        "text": "1,541,971.89",
+        "isTextline": "true",
+        "confidence": 0.87
+      },
+      {
+        "boundingBox": [
+          [
+            1658,
+            504
+          ],
+          [
+            1658,
+            528
+          ],
+          [
+            1740,
+            504
+          ],
+          [
+            1740,
+            528
+          ]
+        ],
+        "id": 122,
+        "isVertical": "true",
+        "text": "87,924.25",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1657,
+            481
+          ],
+          [
+            1657,
+            505
+          ],
+          [
+            1740,
+            481
+          ],
+          [
+            1740,
+            505
+          ]
+        ],
+        "id": 123,
+        "isVertical": "true",
+        "text": "90.075.25",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1656,
+            527
+          ],
+          [
+            1656,
+            552
+          ],
+          [
+            1739,
+            527
+          ],
+          [
+            1739,
+            552
+          ]
+        ],
+        "id": 124,
+        "isVertical": "true",
+        "text": "71,653.75",
+        "isTextline": "true",
+        "confidence": 0.882
+      },
+      {
+        "boundingBox": [
+          [
+            1652,
+            434
+          ],
+          [
+            1652,
+            458
+          ],
+          [
+            1740,
+            434
+          ],
+          [
+            1740,
+            458
+          ]
+        ],
+        "id": 125,
+        "isVertical": "true",
+        "text": "176,326.38",
+        "isTextline": "true",
+        "confidence": 0.881
+      },
+      {
+        "boundingBox": [
+          [
+            1652,
+            457
+          ],
+          [
+            1652,
+            481
+          ],
+          [
+            1740,
+            457
+          ],
+          [
+            1740,
+            481
+          ]
+        ],
+        "id": 126,
+        "isVertical": "true",
+        "text": "212,943.25",
+        "isTextline": "true",
+        "confidence": 0.879
+      },
+      {
+        "boundingBox": [
+          [
+            1650,
+            550
+          ],
+          [
+            1650,
+            575
+          ],
+          [
+            1739,
+            550
+          ],
+          [
+            1739,
+            575
+          ]
+        ],
+        "id": 127,
+        "isVertical": "true",
+        "text": "735,554.30",
+        "isTextline": "true",
+        "confidence": 0.887
+      },
+      {
+        "boundingBox": [
+          [
+            1498,
+            605
+          ],
+          [
+            1498,
+            629
+          ],
+          [
+            1575,
+            605
+          ],
+          [
+            1575,
+            629
+          ]
+        ],
+        "id": 128,
+        "isVertical": "true",
+        "text": "38,400.00",
+        "isTextline": "true",
+        "confidence": 0.877
+      },
+      {
+        "boundingBox": [
+          [
+            1497,
+            628
+          ],
+          [
+            1497,
+            653
+          ],
+          [
+            1575,
+            628
+          ],
+          [
+            1575,
+            653
+          ]
+        ],
+        "id": 129,
+        "isVertical": "true",
+        "text": "79,700.00",
+        "isTextline": "true",
+        "confidence": 0.878
+      },
+      {
+        "boundingBox": [
+          [
+            1492,
+            582
+          ],
+          [
+            1492,
+            606
+          ],
+          [
+            1576,
+            582
+          ],
+          [
+            1576,
+            606
+          ]
+        ],
+        "id": 130,
+        "isVertical": "true",
+        "text": "133,975.00",
+        "isTextline": "true",
+        "confidence": 0.884
+      },
+      {
+        "boundingBox": [
+          [
+            1557,
+            654
+          ],
+          [
+            1557,
+            676
+          ],
+          [
+            1576,
+            654
+          ],
+          [
+            1576,
+            676
+          ]
+        ],
+        "id": 131,
+        "isVertical": "true",
+        "text": "(。",
+        "isTextline": "true",
+        "confidence": 0.717
+      },
+      {
+        "boundingBox": [
+          [
+            1626,
+            609
+          ],
+          [
+            1626,
+            633
+          ],
+          [
+            1645,
+            609
+          ],
+          [
+            1645,
+            633
+          ]
+        ],
+        "id": 132,
+        "isVertical": "true",
+        "text": "一",
+        "isTextline": "true",
+        "confidence": 0.308
+      },
+      {
+        "boundingBox": [
+          [
+            1602,
+            607
+          ],
+          [
+            1602,
+            630
+          ],
+          [
+            1624,
+            607
+          ],
+          [
+            1624,
+            630
+          ]
+        ],
+        "id": 133,
+        "isVertical": "true",
+        "text": "13",
+        "isTextline": "true",
+        "confidence": 0.752
+      },
+      {
+        "boundingBox": [
+          [
+            1601,
+            585
+          ],
+          [
+            1601,
+            607
+          ],
+          [
+            1626,
+            585
+          ],
+          [
+            1626,
+            607
+          ]
+        ],
+        "id": 134,
+        "isVertical": "true",
+        "text": "24",
+        "isTextline": "true",
+        "confidence": 0.821
+      },
+      {
+        "boundingBox": [
+          [
+            1601,
+            631
+          ],
+          [
+            1601,
+            653
+          ],
+          [
+            1623,
+            631
+          ],
+          [
+            1623,
+            653
+          ]
+        ],
+        "id": 135,
+        "isVertical": "true",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.774
+      },
+      {
+        "boundingBox": [
+          [
+            1600,
+            653
+          ],
+          [
+            1600,
+            676
+          ],
+          [
+            1624,
+            653
+          ],
+          [
+            1624,
+            676
+          ]
+        ],
+        "id": 136,
+        "isVertical": "true",
+        "text": "15",
+        "isTextline": "true",
+        "confidence": 0.761
+      },
+      {
+        "boundingBox": [
+          [
+            1656,
+            654
+          ],
+          [
+            1656,
+            678
+          ],
+          [
+            1738,
+            654
+          ],
+          [
+            1738,
+            678
+          ]
+        ],
+        "id": 137,
+        "isVertical": "true",
+        "text": "74,843.00",
+        "isTextline": "true",
+        "confidence": 0.883
+      },
+      {
+        "boundingBox": [
+          [
+            1655,
+            631
+          ],
+          [
+            1655,
+            655
+          ],
+          [
+            1738,
+            631
+          ],
+          [
+            1738,
+            655
+          ]
+        ],
+        "id": 138,
+        "isVertical": "true",
+        "text": "92,300.00",
+        "isTextline": "true",
+        "confidence": 0.88
+      },
+      {
+        "boundingBox": [
+          [
+            1654,
+            607
+          ],
+          [
+            1654,
+            632
+          ],
+          [
+            1738,
+            607
+          ],
+          [
+            1738,
+            632
+          ]
+        ],
+        "id": 139,
+        "isVertical": "true",
+        "text": "43,200.00",
+        "isTextline": "true",
+        "confidence": 0.863
+      },
+      {
+        "boundingBox": [
+          [
+            1650,
+            584
+          ],
+          [
+            1650,
+            608
+          ],
+          [
+            1738,
+            584
+          ],
+          [
+            1738,
+            608
+          ]
+        ],
+        "id": 140,
+        "isVertical": "true",
+        "text": "151,875.00",
+        "isTextline": "true",
+        "confidence": 0.892
+      },
+      {
+        "boundingBox": [
+          [
+            1475,
+            685
+          ],
+          [
+            1475,
+            709
+          ],
+          [
+            1575,
+            685
+          ],
+          [
+            1575,
+            709
+          ]
+        ],
+        "id": 141,
+        "isVertical": "true",
+        "text": "1,105,703.64",
+        "isTextline": "true",
+        "confidence": 0.855
+      },
+      {
+        "boundingBox": [
+          [
+            1577,
+            686
+          ],
+          [
+            1577,
+            710
+          ],
+          [
+            1624,
+            686
+          ],
+          [
+            1624,
+            710
+          ]
+        ],
+        "id": 142,
+        "isVertical": "true",
+        "text": "4,142",
+        "isTextline": "true",
+        "confidence": 0.819
+      },
+      {
+        "boundingBox": [
+          [
+            1632,
+            687
+          ],
+          [
+            1632,
+            710
+          ],
+          [
+            1737,
+            687
+          ],
+          [
+            1737,
+            710
+          ]
+        ],
+        "id": 143,
+        "isVertical": "true",
+        "text": "3.278.677.07",
+        "isTextline": "true",
+        "confidence": 0.872
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 2048,
+    "img_height": 1366,
+    "img_path": ".\\resource\\digidepo_3048008_0025.jpg",
+    "img_name": "digidepo_3048008_0025.jpg"
+  }
+}

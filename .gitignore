@@ -1,4 +1,5 @@
 **/__pycache__/**
+.env
 /ocrenv/
 /build/
 /__pycache__/

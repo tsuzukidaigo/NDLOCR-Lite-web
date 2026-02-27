@@ -32,6 +32,8 @@
   const resultPlaceholder = document.getElementById("result-placeholder");
   const resultText = document.getElementById("result-text");
   const copyBtn = document.getElementById("copy-btn");
+  const captureBtn = document.getElementById("capture-btn");
+  const captureBtnWork = document.getElementById("capture-btn-work");
 
   let selectedFiles = [];
   let previewIdx = 0;
@@ -362,4 +364,75 @@
       setTimeout(() => { copyBtn.textContent = "テキストをコピー"; }, 1500);
     }
   });
+  // ========== Screen Capture ==========
+
+  async function captureScreen() {
+    try {
+      const stream = await navigator.mediaDevices.getDisplayMedia({
+        video: { cursor: "never" },
+        audio: false,
+      });
+      // Grab a single frame
+      const track = stream.getVideoTracks()[0];
+      const imageCapture = new ImageCapture(track);
+      const bitmap = await imageCapture.grabFrame();
+      track.stop(); // stop sharing immediately
+
+      // Draw to offscreen canvas and convert to Blob
+      const canvas = document.createElement("canvas");
+      canvas.width = bitmap.width;
+      canvas.height = bitmap.height;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(bitmap, 0, 0);
+      bitmap.close();
+
+      const blob = await new Promise((resolve) =>
+        canvas.toBlob(resolve, "image/png")
+      );
+      const file = new File([blob], "capture_" + Date.now() + ".png", {
+        type: "image/png",
+      });
+
+      // Add as a selected file and show preview
+      addFiles([file]);
+    } catch (err) {
+      if (err.name !== "NotAllowedError") {
+        console.error("Capture failed:", err);
+      }
+      // User cancelled — do nothing
+    }
+  }
+
+  captureBtn.addEventListener("click", captureScreen);
+  captureBtnWork.addEventListener("click", captureScreen);
+
+  // ========== Clipboard Paste (Ctrl+V) ==========
+
+  const pasteToast = document.getElementById("paste-toast");
+  let toastTimer = null;
+
+  function showPasteToast() {
+    pasteToast.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => pasteToast.classList.remove("show"), 2000);
+  }
+
+  document.addEventListener("paste", (e) => {
+    const items = e.clipboardData && e.clipboardData.items;
+    if (!items) return;
+    for (const item of items) {
+      if (item.type.startsWith("image/")) {
+        e.preventDefault();
+        const blob = item.getAsFile();
+        if (!blob) continue;
+        const file = new File([blob], "paste_" + Date.now() + ".png", {
+          type: blob.type || "image/png",
+        });
+        addFiles([file]);
+        showPasteToast();
+        return;
+      }
+    }
+  });
+
 })();

@@ -1,0 +1,9 @@
+json: true
+langcode: ja
+pdf: false
+pdf_viztxt: false
+prompt: ''
+selected_output_path: null
+tei: true
+txt: true
+xml: true

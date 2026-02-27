@@ -7,7 +7,7 @@ import os
 import numpy as np
 from PIL import Image,ImageGrab
 from pathlib import Path
-sys.path.append(os.path.join(".","src"))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 import ocr
 from tools.ndlkoten2tei import convert_tei
 import xml.etree.ElementTree as ET
@@ -426,7 +426,7 @@ class ImageSelector:
 
 
 class CaptureTool:
-    def __init__(self, page: ft.Page,config_obj:Dict, detector=None, recognizer30=None, recognizer50=None, recognizer100=None, width: int = 400, height: int = 400):
+    def __init__(self, page: ft.Page,config_obj:Dict, detector=None, recognizer30=None, recognizer50=None, recognizer100=None, width: int = 400, height: int = 400, on_upload=None):
         self.page = page
         self.config_obj=config_obj
         self.langcode=config_obj["langcode"]
@@ -440,6 +440,7 @@ class CaptureTool:
         self.img_str=""
         self.result_jsonstr=""
         self.outputdirpath = os.getcwd()
+        self.on_upload = on_upload
         """
         :param page: Fletのページオブジェクト
         """
@@ -475,6 +476,15 @@ class CaptureTool:
         self.retry_btn=ft.ElevatedButton(TRANSLATIONS["capturetool_retry_btn"][self.langcode], on_click=self.start_capture)
         self.cboc_fixed = ft.Checkbox(label=TRANSLATIONS["capturetool_fixregion"][self.langcode], value=False,disabled=True)
         self.ocr_btn = ft.ElevatedButton(TRANSLATIONS["capturetool_ocr_button"][self.langcode], on_click=self.mini_ocr)
+        self.upload_btn = ft.ElevatedButton(
+            TRANSLATIONS["capturetool_upload_btn"][self.langcode],
+            icon=ft.Icons.FILE_UPLOAD,
+            on_click=self._upload_captured_image,
+            style=ft.ButtonStyle(
+                bgcolor=ft.Colors.GREEN_600,
+                color=ft.Colors.WHITE,
+            ),
+        )
         
         self.errorlog=ft.Text("")
         # メインダイアログの構成
@@ -497,10 +507,13 @@ class CaptureTool:
             title=ft.Text(TRANSLATIONS["capturetool_result_title"][self.langcode]),
             content=self.dialog_content,
             actions=[
-                ft.Row([self.retry_btn,
-                self.cboc_fixed,
-                self.ocr_btn,
-                ft.ElevatedButton(TRANSLATIONS["common_close"][self.langcode], on_click=self.close_dialog)])
+                ft.Row([
+                    self.retry_btn,
+                    self.cboc_fixed,
+                    self.upload_btn,
+                    self.ocr_btn,
+                    ft.ElevatedButton(TRANSLATIONS["common_close"][self.langcode], on_click=self.close_dialog),
+                ])
             ],
             actions_alignment=ft.MainAxisAlignment.END,
         )
@@ -700,6 +713,18 @@ class CaptureTool:
         
         self.page.update()
 
+    def _upload_captured_image(self, e):
+        """キャプチャ画像を入力として設定する"""
+        if self.im_crop is None:
+            return
+        os.makedirs(os.path.join(os.getcwd(), PDFTMPPATH), exist_ok=True)
+        save_path = os.path.join(os.getcwd(), PDFTMPPATH, "capture_{}.jpg".format(int(time.time())))
+        self.im_crop.save(save_path)
+        self.dialog.open = False
+        self.page.update()
+        if self.on_upload:
+            self.on_upload(save_path)
+
     def mini_ocr(self,e):
         if self.im_crop is None:
             return
@@ -844,17 +869,18 @@ class CaptureTool:
 
 
 def main(page: ft.Page):
+    _src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
     parser = argparse.ArgumentParser(description="Argument for Inference using ONNXRuntime")
-    parser.add_argument("--det-weights", type=str, required=False, help="Path to rtmdet onnx file", default="./src/model/deim-s-1024x1024.onnx")
-    parser.add_argument("--det-classes", type=str, required=False, help="Path to list of class in yaml file",default="./src/config/ndl.yaml")
+    parser.add_argument("--det-weights", type=str, required=False, help="Path to rtmdet onnx file", default=os.path.join(_src, "model", "deim-s-1024x1024.onnx"))
+    parser.add_argument("--det-classes", type=str, required=False, help="Path to list of class in yaml file", default=os.path.join(_src, "config", "ndl.yaml"))
     parser.add_argument("--det-score-threshold", type=float, required=False, default=0.2)
     parser.add_argument("--det-conf-threshold", type=float, required=False, default=0.25)
     parser.add_argument("--det-iou-threshold", type=float, required=False, default=0.2)
 
-    parser.add_argument("--rec-weights30", type=str, required=False, help="Path to parseq-tiny onnx file", default="./src/model/parseq-ndl-16x256-30-tiny-192epoch-tegaki3.onnx")
-    parser.add_argument("--rec-weights50", type=str, required=False, help="Path to parseq-tiny onnx file", default="./src/model/parseq-ndl-16x384-50-tiny-146epoch-tegaki2.onnx")
-    parser.add_argument("--rec-weights", type=str, required=False, help="Path to parseq-tiny onnx file", default="./src/model/parseq-ndl-16x768-100-tiny-165epoch-tegaki2.onnx")
-    parser.add_argument("--rec-classes", type=str, required=False, help="Path to list of class in yaml file", default="./src/config/NDLmoji.yaml")
+    parser.add_argument("--rec-weights30", type=str, required=False, help="Path to parseq-tiny onnx file", default=os.path.join(_src, "model", "parseq-ndl-16x256-30-tiny-192epoch-tegaki3.onnx"))
+    parser.add_argument("--rec-weights50", type=str, required=False, help="Path to parseq-tiny onnx file", default=os.path.join(_src, "model", "parseq-ndl-16x384-50-tiny-146epoch-tegaki2.onnx"))
+    parser.add_argument("--rec-weights", type=str, required=False, help="Path to parseq-tiny onnx file", default=os.path.join(_src, "model", "parseq-ndl-16x768-100-tiny-165epoch-tegaki2.onnx"))
+    parser.add_argument("--rec-classes", type=str, required=False, help="Path to list of class in yaml file", default=os.path.join(_src, "config", "NDLmoji.yaml"))
     parser.add_argument("--device", type=str, required=False, help="Device use (cpu or cuda)", choices=["cpu", "cuda"], default="cpu")
     args = parser.parse_args()
     
@@ -971,7 +997,6 @@ def main(page: ft.Page):
             preview_next_btn.disabled=flag
             ocr_btn.disabled=flag
             crop_btn.disabled=flag
-            cap_btn.disabled=flag
             localebutton.disabled=flag
             
 
@@ -1129,7 +1154,6 @@ def main(page: ft.Page):
                 parts_control(False)
                 page.update()
 
-        
         def pick_files_result(e: ft.FilePickerResultEvent):
             if e.files:
                 selected_input_path.value=e.files[0].path
@@ -1381,10 +1405,29 @@ def main(page: ft.Page):
                                 recognizer100=origin_recognizer,
                                 outputdirpath=selected_output_path.value)
 
+        def on_capture_upload(save_path):
+            """CaptureToolからのアップロードコールバック"""
+            nonlocal inputpathlist, outputtxtlist
+            inputpathlist.clear()
+            outputtxtlist.clear()
+            inputpathlist.append(save_path)
+            selected_input_path.value = save_path
+            selector.set_image(inputpathlist)
+            if selected_output_path.value is not None:
+                parts_control(False)
+            if config_obj["langcode"] == "ja":
+                progressmessage.value = "キャプチャ画像を入力に設定しました"
+            else:
+                progressmessage.value = "Captured image set as input"
+            progressmessage.update()
+            selected_input_path.update()
+            page.update()
+
         capture_tool=CaptureTool(page,config_obj,detector=origin_detector,
                                 recognizer30=origin_recognizer30,
                                 recognizer50=origin_recognizer50,
-                                recognizer100=origin_recognizer)
+                                recognizer100=origin_recognizer,
+                                on_upload=on_capture_upload)
         page.overlay.extend([customize_dlg_modal,pick_files_dialog,pick_directory_dialog,pick_output_dialog,
                             selector.dialog,selector.zoom_dialog,selector.result_dialog,
                             capture_tool.dialog,capture_tool.result_dialog])
@@ -1394,12 +1437,6 @@ def main(page: ft.Page):
                                             padding=10,
                                             shape=ft.RoundedRectangleBorder(radius=10)),
                                         disabled=True)
-        cap_btn = ft.ElevatedButton(text=TRANSLATIONS["main_cap_btn"][config_obj["langcode"]],
-                                        on_click=capture_tool.start_capture,
-                                        style=ft.ButtonStyle(
-                                            padding=10,
-                                            shape=ft.RoundedRectangleBorder(radius=10)),
-                                        disabled=False)
         explain_label=ft.Text(TRANSLATIONS["main_explain"][config_obj["langcode"]])
         localebutton=ft.CupertinoSlidingSegmentedButton(
                         selected_index=0 if config_obj["langcode"]=="ja" else 1,
@@ -1407,47 +1444,141 @@ def main(page: ft.Page):
                         on_change=handle_locale_change,
                         controls=[ft.Text("日本語"), ft.Text("English")],
                     )
-        page.add(
-            ft.Row(
-                [
-                   localebutton, 
-                ]
-            ),
-            ft.Row(
-                [
-                    explain_label,
-                    cap_btn
-                ],
+
+        # --- カード風レイアウト用ヘルパー ---
+        def _card(content, **kwargs):
+            return ft.Container(
+                content=content,
+                padding=16,
+                border_radius=12,
+                bgcolor=ft.Colors.WHITE,
+                shadow=ft.BoxShadow(
+                    spread_radius=0, blur_radius=8,
+                    color=ft.Colors.with_opacity(0.08, ft.Colors.BLACK),
+                    offset=ft.Offset(0, 2),
                 ),
-            ft.Divider(),
+                **kwargs,
+            )
+
+        page.bgcolor = ft.Colors.GREY_100
+
+        page.add(
+            # ヘッダー
             ft.Row(
-                [
-                    file_upload_btn,
-                    directory_upload_btn,
-                    ft.Text(TRANSLATIONS["main_target_label"][config_obj["langcode"]]),
-                    selected_input_path,
-                ]
+                [localebutton],
+                alignment=ft.MainAxisAlignment.END,
             ),
-            ft.Divider(),
-            ft.Row(
-                [
-                    directory_output_btn,
-                    ft.Text(TRANSLATIONS["main_output_label"][config_obj["langcode"]]),
-                    selected_output_path,
-                ]
+            ft.Container(height=4),
+            # キャプチャカード
+            _card(
+                ft.Row(
+                    [
+                        ft.Container(
+                            content=ft.Column(
+                                [
+                                    ft.Icon(ft.Icons.SCREENSHOT_MONITOR, size=32, color=ft.Colors.WHITE),
+                                    ft.Text(TRANSLATIONS["main_cap_btn"][config_obj["langcode"]],
+                                            color=ft.Colors.WHITE, weight=ft.FontWeight.BOLD, size=13),
+                                ],
+                                horizontal_alignment=ft.CrossAxisAlignment.CENTER,
+                                alignment=ft.MainAxisAlignment.CENTER,
+                                spacing=4,
+                            ),
+                            width=140, height=80,
+                            border_radius=12,
+                            gradient=ft.LinearGradient(
+                                begin=ft.alignment.top_left,
+                                end=ft.alignment.bottom_right,
+                                colors=[ft.Colors.DEEP_PURPLE_400, ft.Colors.INDIGO_400],
+                            ),
+                            alignment=ft.alignment.center,
+                            on_click=capture_tool.start_capture,
+                            ink=True,
+                        ),
+                        ft.Container(width=16),
+                        ft.Column(
+                            [
+                                explain_label,
+                                ft.Text(
+                                    TRANSLATIONS["main_capture_hint"][config_obj["langcode"]],
+                                    size=12, color=ft.Colors.GREY_500, italic=True,
+                                ),
+                            ],
+                            spacing=4,
+                        ),
+                    ],
+                    vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                ),
             ),
-            ft.Divider(),
-            ft.Row(
-                [ocr_btn,
-                crop_btn,
-                ft.Column([chkbx_visualize,customize_btn
-                            ]),
-                ft.Column([progressmessage,progressbar]),
-                ]
+            ft.Container(height=4),
+            # 入力カード
+            _card(
+                ft.Column([
+                    ft.Text(TRANSLATIONS["main_target_label"][config_obj["langcode"]],
+                            weight=ft.FontWeight.BOLD, size=13, color=ft.Colors.GREY_700),
+                    ft.Row(
+                        [
+                            file_upload_btn,
+                            directory_upload_btn,
+                        ],
+                    ),
+                    ft.Container(
+                        content=selected_input_path,
+                        padding=ft.padding.symmetric(horizontal=8, vertical=4),
+                        border_radius=6,
+                        bgcolor=ft.Colors.GREY_100,
+                        width=900,
+                    ),
+                ], spacing=8),
             ),
-            ft.Divider(),
-            ft.Row([ft.Text(TRANSLATIONS["main_preview_label"][config_obj["langcode"]]),preview_prev_btn,preview_next_btn,current_visualizeimgname]),
-            ft.Row([preview_image_int,preview_text_col])
+            ft.Container(height=4),
+            # 出力カード
+            _card(
+                ft.Column([
+                    ft.Text(TRANSLATIONS["main_output_label"][config_obj["langcode"]],
+                            weight=ft.FontWeight.BOLD, size=13, color=ft.Colors.GREY_700),
+                    ft.Row([directory_output_btn]),
+                    ft.Container(
+                        content=selected_output_path,
+                        padding=ft.padding.symmetric(horizontal=8, vertical=4),
+                        border_radius=6,
+                        bgcolor=ft.Colors.GREY_100,
+                        width=900,
+                    ),
+                ], spacing=8),
+            ),
+            ft.Container(height=4),
+            # OCR操作カード
+            _card(
+                ft.Row(
+                    [
+                        ocr_btn,
+                        crop_btn,
+                        ft.Container(width=12),
+                        ft.Column([chkbx_visualize, customize_btn], spacing=4),
+                        ft.Container(width=12),
+                        ft.Column([progressmessage, progressbar], spacing=4),
+                    ],
+                    vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                ),
+            ),
+            ft.Container(height=4),
+            # プレビューカード
+            _card(
+                ft.Column([
+                    ft.Row(
+                        [
+                            ft.Text(TRANSLATIONS["main_preview_label"][config_obj["langcode"]],
+                                    weight=ft.FontWeight.BOLD, size=13, color=ft.Colors.GREY_700),
+                            preview_prev_btn,
+                            preview_next_btn,
+                            current_visualizeimgname,
+                        ],
+                        vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                    ),
+                    ft.Row([preview_image_int, preview_text_col]),
+                ], spacing=8),
+            ),
         )
         page.update()
     renderui()
